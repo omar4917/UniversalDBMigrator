@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Large backup files
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Zip files
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Test apps and generated migrations
+TestAppForDB/
+updated testapp/
+tax-solution/
+_web_migrate_*/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Old versioned files - only keep main versions
+db_migrator_gui_v*.py
+relationship_explorer_v*.py
+
+# Test versions
+*_vtest.py
+*_vtest.spec
